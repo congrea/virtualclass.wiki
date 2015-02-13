@@ -13,7 +13,7 @@ After installed "virtualclass" module you will have to add an activity. For how 
 #### For add new session
 
 <figure>
-    <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/create_vc_activity_after.png" /><br/>
+    <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/create_vc_activity_after.png" width="800" height="600"/><br/>
     <figcaption><i> Figure 1</i></figcaption>
 </figure>
 
