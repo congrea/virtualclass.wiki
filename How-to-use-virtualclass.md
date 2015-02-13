@@ -38,7 +38,7 @@ Then  Open time should be something like "12 Feb 2015 15 : 30"
 After filled the form, you can press the save button for submit the form.
 
 <figure>
-    <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/joinvirtualclass_after.png" /><br/>
+    <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/joinvirtualclass_after.png" width="90%" /><br/>
     <figcaption><i> Figure 2</i></figcaption>
 </figure>
 
