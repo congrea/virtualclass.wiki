@@ -14,9 +14,9 @@ After installed "virtualclass" module you will have to add an activity. For how 
 
 <figure>
     <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/create_vc_activity_after.png" /><br/>
-    <figcaption><b> Figure 2</b></figcaption>
+    <figcaption><i> Figure 1</i></figcaption>
 </figure>
-_Figure:- 1_
+
 
 As highlighted in Figure 1  **Fill the required field**
 
@@ -39,10 +39,10 @@ After filled the form, you can press the save button for submit the form.
 
 <figure>
     <img src="https://raw.githubusercontent.com/vidyamantra/vm-images/master/virtualclass/wiki/joinvirtualclass_after.png" /><br/>
-    <figcaption><b> Figure 2</b></figcaption>
+    <figcaption><i> Figure 2</i></figcaption>
 </figure>
 
-_Figure:- 2_
+
 ***
 
 ### Step 2
