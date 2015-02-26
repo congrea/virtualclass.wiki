@@ -1,4 +1,4 @@
-# Officially Support Browsers  
+# Officially Supported Browsers  
 
 **Partial Support** : User would be able to hear Audio, See Whiteboard and Shared Screen and participate in Chat but may not be able to share his/her Webcam or Audio with other users.  
 **Note** : We test only on latest stable versions of browsers.  
