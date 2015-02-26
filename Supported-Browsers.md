@@ -13,8 +13,9 @@ Opera (Without ScreenShare)
 ### Desktop  
 Chrome (Full Support)  
 Firefox (Full Support)  
+Opera (Full Support)  
 Safari (Partial Support)  
-Opera (Partial Support)  
+
 ### Tablet  
 iPad (IOS) : Safari (Partial Support)  
 Android : Chrome (Partial Support)  
