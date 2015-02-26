@@ -7,6 +7,7 @@
 ### Desktop  
 Chrome (Full Support)  
 Firefox (Full Support)  
+Opera (Without ScreenShare)  
 
 ## Participents/Students  
 ### Desktop  
