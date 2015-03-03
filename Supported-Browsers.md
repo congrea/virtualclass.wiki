@@ -80,15 +80,17 @@ Chrome for Android 40
                         Desktop
                     </p>
                 </th>
-                <th colspan="2">
+                <th>
                     <p dir="ltr">
                         Tablet
                     </p>
                 </th>
-                
+                <td>
+                    <br/>
+                </td>
             </tr>
             <tr>
-                <td rowspan="5">
+                <td rowspan="6">
                     <p dir="ltr">
                         canvas
                     </p>
@@ -196,9 +198,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         opera
                     </p>
@@ -233,7 +232,7 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td rowspan="3">
+                <td rowspan="5">
                     <p dir="ltr">
                         Websocket
                     </p>
@@ -301,9 +300,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         opera
                     </p>
@@ -333,12 +329,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="4">
                     <p dir="ltr">
                         getUserMedia/Stream
                     </p>
@@ -366,9 +359,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -386,9 +376,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         opera
@@ -419,12 +406,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="5">
                     <p dir="ltr">
                         indexedDb
                     </p>
@@ -452,9 +436,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -477,9 +458,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         ie
                     </p>
@@ -497,9 +475,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         safari
@@ -530,12 +505,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="6">
                     <p dir="ltr">
                         Web worker
                     </p>
@@ -563,9 +535,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -588,9 +557,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         ie
                     </p>
@@ -609,9 +575,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         safari
                     </p>
@@ -629,9 +592,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         opera
@@ -662,12 +622,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="5">
                     <p dir="ltr">
                         Web Audio Api
                     </p>
@@ -695,9 +652,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -720,9 +674,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         safari
                     </p>
@@ -740,9 +691,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         opera
@@ -773,12 +721,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="6">
                     <p dir="ltr">
                         localStorage
                     </p>
@@ -806,9 +751,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -831,9 +773,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         ie
                     </p>
@@ -852,9 +791,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         safari
                     </p>
@@ -872,9 +808,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         opera
@@ -905,12 +838,9 @@ Chrome for Android 40
                 <td>
                     <br/>
                 </td>
-                <td>
-                    <br/>
-                </td>
             </tr>
             <tr>
-                <td>
+                <td rowspan="6">
                     <p dir="ltr">
                         Typed Array
                     </p>
@@ -938,9 +868,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         firefox
                     </p>
@@ -963,9 +890,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         ie
                     </p>
@@ -983,9 +907,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <p dir="ltr">
                         safari
@@ -1005,9 +926,6 @@ Chrome for Android 40
             </tr>
             <tr>
                 <td>
-                    <br/>
-                </td>
-                <td>
                     <p dir="ltr">
                         opera
                     </p>
@@ -1025,9 +943,6 @@ Chrome for Android 40
                 </td>
             </tr>
             <tr>
-                <td>
-                    <br/>
-                </td>
                 <td>
                     <br/>
                 </td>
