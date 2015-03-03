@@ -61,7 +61,7 @@ Chrome for Android 40
 
 ## Technology /API used 
 ######PS:- Partially Supported
-<table cellpadding="5">
+<table >
         <colgroup>
             <col width="187"/>
             <col width="103"/>
@@ -86,9 +86,7 @@ Chrome for Android 40
                         Tablet
                     </p>
                 </th>
-                <td>
-                    <br/>
-                </td>
+               
             </tr>
             <tr>
                 <td rowspan="6">
