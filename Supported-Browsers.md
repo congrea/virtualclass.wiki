@@ -81,7 +81,7 @@ Chrome for Android 40
                         Desktop
                     </p>
                 </th>
-                <th>
+                <th colspan="2">
                     <p dir="ltr">
                         Tablet
                     </p>
