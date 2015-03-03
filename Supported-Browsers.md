@@ -60,7 +60,7 @@ IOS Safari 8.1
 Chrome for Android 40  
 
 ## Technology/API supported
-<table border="1" cellpadding="10">
+<table cellpadding="5">
         <colgroup>
             <col width="187"/>
             <col width="103"/>
