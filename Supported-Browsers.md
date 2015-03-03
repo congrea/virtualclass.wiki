@@ -59,7 +59,8 @@ Opera 27
 IOS Safari 8.1  
 Chrome for Android 40  
 
-## Technology/API supported
+## Technology /API used 
+######PS:- Partially Supported
 <table cellpadding="5">
         <colgroup>
             <col width="187"/>
