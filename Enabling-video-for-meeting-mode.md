@@ -2,7 +2,7 @@ Once you enter the meeting mode you will witness a blank video block which denot
 
 Hence you are supposed to enable your camera to have a hassle free video interaction during the meeting.
 
-In any situation, if the participants video shows a black screen, it depicts that the camera has been disabled from their end.
+In any situation, if the participant's video shows a black screen, it depicts that the camera has been disabled from his/her end.
 <br>
 <br>
 <br>
