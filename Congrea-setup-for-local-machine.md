@@ -4,10 +4,10 @@
 
 * Go to (virtualclass/example/index1.php , line no :- 60), change path (replace this https://live.congrea.net/virtualclass/  to  https://localhost/virtualclass/). If the name of your server is localhost, write  https://localhost/virtualclass/ or if server name is xyz write  https://xyz/virtualclass/
 
-* Url for teacher :-
+* Url for teacher
      https://localhost/virtualclass/example/index1.php?id=148&role=t&name=teacher
      &room=10&play=false&themecolor=gray&pushtotalk=1&anyonepresenter=0&wnr=0#
 
-* Url for student :-
+* Url for student
       https://localhost/virtualclass/example/index1.php?id=123&role=s&name=student
       &room=10&play=false&themecolor=gray&pushtotalk=1&anyonepresenter=0&wnr=0#
