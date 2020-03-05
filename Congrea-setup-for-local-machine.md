@@ -1,0 +1,1 @@
+[Congrea local machine setup documentation](https://docs.google.com/document/d/1NspPgtWXZBU5Yw_LNvqYAjyuoMcFX2LEfRMYfJigh0Y/edit)
